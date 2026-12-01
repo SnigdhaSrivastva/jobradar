@@ -1,4 +1,4 @@
-# jobradar
+# JobRadar: Job Discovery and Resume Matching
 
 [![CI](https://github.com/SnigdhaSrivastva/jobradar/actions/workflows/ci.yml/badge.svg)](https://github.com/SnigdhaSrivastva/jobradar/actions/workflows/ci.yml)
 [![Daily scan](https://github.com/SnigdhaSrivastva/jobradar/actions/workflows/daily.yml/badge.svg)](https://github.com/SnigdhaSrivastva/jobradar/actions/workflows/daily.yml)
